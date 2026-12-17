@@ -240,7 +240,7 @@ function App() {
             <span className="section-kicker">07 / START A CONVERSATION</span>
             <h2>Let's make your<br/><em>space feel safer.</em></h2>
             <p>Tell us what you need help with. Our team can arrange an inspection and recommend the next step.</p>
-            <a className="contact-detail" href="tel:+916374017914"><Phone size={17}/><span>Chennai: +91 63740 17914</span></a>
+            <a className="contact-detail" href="tel:+916379031176"><Phone size={17}/><span>Chennai: +91 63790 31176</span></a>
             <a className="contact-detail" href="tel:+919361418537"><Phone size={17}/><span>Coimbatore: +91 93614 18537</span></a>
             <a className="contact-detail" href="mailto:info.aranpestcontrol@gmail.com"><Mail size={17}/><span>info.aranpestcontrol@gmail.com</span></a>
           </div>
